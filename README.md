@@ -1,12 +1,38 @@
-# React + Vite
+# URL Shortener 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Hey there! 👋  
+This is my **URL Shortener project** — a small but powerful web app that turns those long, messy URLs into neat, shareable links. Perfect for sharing on social media, messages, or anywhere you want to save some space!  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Why I Built This
 
-## Expanding the ESLint configuration
+We often deal with long URLs that are impossible to remember or look messy when shared. I wanted to create a simple tool that **makes URLs clean and easy to use**, while learning more about backend and frontend integration in real projects.  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## What It Can Do
+
+- Shorten any long URL into a compact link.
+- Validates URLs to make sure they work.
+- Fast and simple interface — no fluff.
+- Optional: Keep track of how many times a link is clicked (if implemented).  
+
+---
+
+## Tech Stack
+
+Here’s what I used to bring this project to life:
+
+- **Frontend:** HTML, CSS, JavaScript, React (if used)
+- **Backend:** Node.js + Express
+- **Database:** MongoDB / MySQL (adjust if you used something else)
+- **Version Control:** Git & GitHub  
+
+---
+
+## How to Try It Out
+
+1. **Clone the repo**  
+```bash
+git clone https://github.com/Janhvi0907/2201640130135.git
